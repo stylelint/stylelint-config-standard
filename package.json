@@ -54,12 +54,12 @@
   },
   "devDependencies": {
     "@stylelint/prettier-config": "^4.1.0",
-    "@stylelint/remark-preset": "^5.1.2",
-    "eslint": "^10.13.0",
+    "@stylelint/remark-preset": "^6.0.0",
+    "eslint": "^10.16.0",
     "eslint-config-stylelint": "^28.0.0",
-    "lint-staged": "^17.6.0",
+    "lint-staged": "^17.6.3",
     "npm-run-all": "^4.1.5",
-    "prettier": "^3.9.10",
+    "prettier": "^3.10.1",
     "remark-cli": "^12.0.1",
     "stylelint": "^18.0.0"
   },
